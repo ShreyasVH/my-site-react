@@ -136,7 +136,7 @@ class BrowseCore extends Component {
                     <img
                         className={this.props.classes.cardImage}
                         src={form.imageUrl}
-                        alt={form.pokemonName + '_' + form.formName}
+                        alt={form.pokemonName + '_' + form.name}
                         height={200}
                         width={200}
                     />
@@ -146,12 +146,12 @@ class BrowseCore extends Component {
                         {'#' + form.pokemonNumber + ' ' + form.pokemonName}
                     </p>
                     <p>
-                        {form.formName}
+                        {form.name}
                     </p>
                     <EditIcon
                         className={this.props.classes.edit}
                         color='primary'
-                        onClick={this.handleEditClick(form.formId)}
+                        onClick={this.handleEditClick(form.id)}
                     />
                 </div>
             </Grid>

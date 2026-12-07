@@ -31,7 +31,7 @@ export default class Update extends Component {
         const allPokemons = allPokemonsResponse.data;
 
         let filterOptions = {
-            number: {
+            pokemonNumber: {
                 displayName: 'Pokemon',
                 type: FILTER_TYPE.CHECKBOX,
                 baseType: BASE_FILTER_TYPE.AND,
@@ -64,6 +64,11 @@ export default class Update extends Component {
             for (const [key, list] of Object.entries(this.state.selectedFiltersTemp)) {
                 payload.filters[key] = list;
             }
+
+            payload.sortMap = {
+                pokemonNumber: 'Asc',
+                id: 'Asc'
+            };
 
             const filterResponse = await PogoUtils.getFormsWithFilter(payload);
             let updatedState = Utils.copyObject(this.state);
