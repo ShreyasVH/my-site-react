@@ -2,6 +2,7 @@ import {
     BASE_URL_POGO,
     GEM_MON_BY_NUMBER,
     GET_ALL_REGIONS,
+    GET_ALL_TYPES,
     GET_ALL_POKEMONS,
     ADD_POKEMON,
     UPDATE_POKEMON,
@@ -80,4 +81,9 @@ export default class PogoUtils {
         let url = BASE_URL_POGO + GET_EVENTS_WITH_FILTER;
         return ApiHelper.post(url, payload);
     }
+
+    static getAllTypes = () => {
+        let url = BASE_URL_POGO + GET_ALL_TYPES;
+        return ApiHelper.get(url);
+    };
 }
