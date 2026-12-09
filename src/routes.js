@@ -117,6 +117,10 @@ export const RouteMappings = [
         filePath: './containers/pogo/mons/update'
     },
     {
+        route: '/pogo/mons/add',
+        filePath: './containers/pogo/mons/add'
+    },
+    {
         route: '/pogo/forms/update',
         filePath: './containers/pogo/forms/update'
     },

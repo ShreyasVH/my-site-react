@@ -3,6 +3,7 @@ import {
     GEM_MON_BY_NUMBER,
     GET_ALL_REGIONS,
     GET_ALL_POKEMONS,
+    ADD_POKEMON,
     UPDATE_POKEMON,
     GET_FORM_BY_ID,
     UPDATE_FORM,
@@ -33,6 +34,11 @@ export default class PogoUtils {
     static update = (payload, number) => {
         let url = BASE_URL_POGO + UPDATE_POKEMON.replace('{number}', number);
         return ApiHelper.put(url, payload);
+    }
+
+    static add = (payload, number) => {
+        let url = BASE_URL_POGO + ADD_POKEMON.replace('{number}', number);
+        return ApiHelper.post(url, payload);
     }
 
     static getFormById = id => {

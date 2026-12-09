@@ -57,6 +57,7 @@ export const GET_STATS = 'cricbuzz/stats';
 export const GEM_MON_BY_NUMBER = 'pogo/pokemon/num/{number}';
 export const GET_ALL_POKEMONS = 'pogo/pokemon/all';
 export const UPDATE_POKEMON = 'pogo/pokemon/{number}';
+export const ADD_POKEMON = 'pogo/pokemon';
 
 export const GET_ALL_REGIONS = 'pogo/regions';
 
