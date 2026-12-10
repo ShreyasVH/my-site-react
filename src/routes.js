@@ -153,6 +153,10 @@ export const RouteMappings = [
         filePath: './containers/pogo/events/list'
     },
     {
+        route: '/pogo/mons/type',
+        filePath: './containers/pogo/mons/typeCombinations'
+    },
+    {
         filePath: './containers/notFound'
     }
 ];
