@@ -12,7 +12,8 @@ import {
     GET_FORMS_WITH_FILTER,
     GET_EVENT_BY_ID,
     UPDATE_EVENT,
-    CREATE_EVENT, GET_EVENTS_WITH_FILTER
+    CREATE_EVENT, GET_EVENTS_WITH_FILTER,
+    GET_MONS_WITH_FILTER
 } from '../../constants';
 import ApiHelper from '../apiHelper';
 
@@ -86,4 +87,9 @@ export default class PogoUtils {
         let url = BASE_URL_POGO + GET_ALL_TYPES;
         return ApiHelper.get(url);
     };
+
+    static getMonsWithFilter = (payload) => {
+        let url = BASE_URL_POGO + GET_MONS_WITH_FILTER;
+        return ApiHelper.post(url, payload);
+    }
 }
